@@ -1,1 +1,1 @@
-# yaSDET
+# Проект yaSDET
